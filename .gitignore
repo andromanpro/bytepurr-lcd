@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+*.log
+*.tmp
+*.lnk
+settings.json
+build/
+dist/
+*.spec
+поставки/
